@@ -2,6 +2,8 @@
 
 <img src="Images/cloudstrapbanner.png" width="1320" height="534" />
 
+</div>
+
 > [!CAUTION]
 > The only official places to download Cloudstrap is this GitHub repository,
 > If you have got it from the wrong source dont panic as someone wont be able to
