@@ -25,3 +25,15 @@
 > Cloudstrap is not associated with Roblox Corporation,
 > Roblox is a trademark of Roblox Corporation.
 
+[repo-latest]:   https://github.com/ItzBloxxy/Bubblestrap/releases/latest
+
+[badge-repo-latest]: https://img.shields.io/github/v/release/ItzBloxxy/Bubblestrap?style=for-the-badge&color=4caf51
+[badge-repo-stars]: https://img.shields.io/github/stars/ItzBloxxy/Bubblestrap?style=for-the-badge&color=ff9800
+[badge-repo-license]: https://img.shields.io/github/license/ItzBloxxy/Bubblestrap?style=for-the-badge&color=2196f3
+[badge-repo-downloads-latest]: https://img.shields.io/github/downloads/ItzBloxxy/Bubblestrap/latest/total?style=for-the-badge&color=e91e63
+[badge-repo-downloads-total]: https://img.shields.io/github/downloads/ItzBloxxy/Bubblestrap/total?style=for-the-badge&color=9c27b0
+
+[repo-latest]: https://github.com/ItzBloxxy/Bubblestrap/releases/latest
+[repo-stargazer]: https://github.com/ItzBloxxy/Bubblestrap/stargazers
+[repo-license]: https://github.com/ItzBloxxy/Bubblestrap/blob/master/LICENSE
+[repo-releases]: https://github.com/ItzBloxxy/Bubblestrap/releases
