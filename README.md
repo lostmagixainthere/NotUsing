@@ -2,6 +2,8 @@
 
 <img src="Images/cloudstrapbanner.png" width="1320" height="534" />
 
+<br/><br/>
+
 [![Version][badge-repo-latest]][repo-latest] 
 [![Stars][badge-repo-stars]][repo-stargazer] 
 [![License][badge-repo-license]][repo-license] 
