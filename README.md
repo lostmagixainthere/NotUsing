@@ -35,5 +35,5 @@
 
 [repo-latest]: https://github.com/lostmagixainthere/Cloudstrap/releases/latest
 [repo-stargazer]: https://github.com/lostmagixainthere/Cloudstrap/stargazers
-[repo-license]: https://github.com/lostmagixainthere/Cloudstrap/LICENSE
+[repo-license]: https://github.com/lostmagixainthere/Cloudstrap?files=1&tab=MIT-1-ov-file
 [repo-releases]: https://github.com/lostmagixainthere/Cloudstrap/releases
