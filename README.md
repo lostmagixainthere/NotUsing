@@ -7,7 +7,6 @@
 [![Version][badge-repo-latest]][repo-latest] 
 [![Stars][badge-repo-stars]][repo-stargazer] 
 [![License][badge-repo-license]][repo-license] 
-[![Downloads (Latest)][badge-repo-downloads-latest]][repo-releases] 
 [![Downloads (Total)][badge-repo-downloads-total]][repo-releases] 
 
 </div>
@@ -30,7 +29,6 @@
 [badge-repo-latest]: https://img.shields.io/github/v/release/lostmagixainthere/Cloudstrap?style=for-the-badge&color=4caf51
 [badge-repo-stars]: https://img.shields.io/github/stars/lostmagixainthere/Cloudstrap?style=for-the-badge&color=ff9800
 [badge-repo-license]: https://img.shields.io/github/license/lostmagixainthere/Cloudstrap?style=for-the-badge&color=2196f3
-[badge-repo-downloads-latest]: https://img.shields.io/github/downloads/lostmagixainthere/Cloudstrap/latest/total?style=for-the-badge&color=e91e63
 [badge-repo-downloads-total]: https://img.shields.io/github/downloads/lostmagixainthere/Cloudstrap/total?style=for-the-badge&color=9c27b0
 
 [repo-latest]: https://github.com/lostmagixainthere/Cloudstrap/releases/latest
