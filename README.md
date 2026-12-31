@@ -1,3 +1,3 @@
-<div align="center">
+<div align="left">
 
 <img src="Images/cloudstraplogo.png" width="200" />
