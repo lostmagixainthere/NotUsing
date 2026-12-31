@@ -1,7 +1,8 @@
 > [!CAUTION]
-> The only official places to download Fishstrap are this GitHub repository and
-> our website <https://www.fishstrap.app>. Any other websites offering downloads
-> or claiming to be us are not controlled by us, do not download from them.
+> The only official places to download Cloudstrap are this GitHub repository,
+> If you have got it from the wrong source dont panic as someone wont be able to
+> get a trojan into a exe easily click on the link in the bootstrapper settings to
+> download a official copy for peace of mind.
 
 <div align="left">
 
