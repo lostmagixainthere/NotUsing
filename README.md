@@ -25,51 +25,21 @@ If you found any bugs, please [open an issue here][repo-new-issue] or make a new
 post in [our Discord server][discord-invite]'s `#support-and-bugs` channel.
 
 > [!NOTE]
-> Fishstrap is an application for **Windows 10 and above.** For other operating
-> systems, such as Mac OS and various Linux distributions, you can try
-> [AppleBlox][appleblox] and [Sober][sober] respectively.
-
-## Features
-
-- Detailed server information using [RoValra][rovalra]'s API
-- Support for Roblox Studio
-- Unhidden FastFlags editor
-  - You cannot apply FastFlags not present in the allowlist. This does not
-    affect Roblox Studio. [Learn more][devforum-fflags]
-- Global Basic Settings editor
-  - Ability to increase frame rate cap, toggle quality levels and more
-- Fishstrap's own game invites
-  - Try it out now — this link will lead you to Crossroads (don't turn left!):
-    <https://www.fishstrap.app/v1/joingame?placeId=1818>
-- Cache cleaner, channel switcher and many more
-
-## Special thanks
-
-- [Valra](https://github.com/NotValra) for providing their API
-- Other independent contributors
+> Fishstrap is an application for **Windows 10 and above.**
 
 <div align="center">
 
-![][repo-showcase-light]
-![][repo-showcase-dark]
-
 </div>
 
-[banner-light]: https://github.com/fishstrap/fishstrap/raw/main/Images/Fishstrap-Light.png#gh-light-mode-only
-[banner-dark]:  https://github.com/fishstrap/fishstrap/raw/main/Images/Fishstrap-Dark.png#gh-dark-mode-only
-
-[badge-license]:   https://img.shields.io/github/license/fishstrap/fishstrap?style=flat-square
+[badge-license]:   https://img.shields.io/github/license/Cloudstrap/Cloudstrap?style=flat-square
 [badge-actions]:   https://img.shields.io/github/actions/workflow/status/fishstrap/fishstrap/ci-release.yml?branch=main&style=flat-square&label=builds
 [badge-downloads]: https://img.shields.io/github/downloads/fishstrap/fishstrap/latest/total?style=flat-square&color=981bfe
-[badge-latest]:    https://img.shields.io/github/v/release/fishstrap/fishstrap?style=flat-square&color=7a39fb
+[badge-latest]:    https://img.shields.io/github/v/release/Cloudstrap/Cloudstrap?style=flat-square&color=7a39fb
 [badge-discord]:   https://img.shields.io/discord/1299397064165429360?style=flat-square&logo=discord&logoColor=white&logoSize=auto&label=discord&color=4d3dff
 [badge-stars]:     https://img.shields.io/github/stars/fishstrap/fishstrap?style=flat-square&color=dd9900
 
-[repo-latest]:    https://github.com/fishstrap/fishstrap/releases/latest
-[repo-new-issue]: https://github.com/fishstrap/fishstrap/issues/new/choose
-
-[repo-showcase-dark]:  https://github.com/fishstrap/fishstrap/raw/main/Images/Showcase-Dark.png#gh-dark-mode-only
-[repo-showcase-light]:  https://github.com/fishstrap/fishstrap/raw/main/Images/Showcase-Light.png#gh-light-mode-only
+[repo-latest]:    https://github.com/Cloudstrap/Cloudstrap/releases/latest
+[repo-new-issue]: https://github.com/Cloudstrap/Cloudstrap/issues/new/choose
 
 [discord-invite]: https://discord.gg/SRs5zb9BJd
 
