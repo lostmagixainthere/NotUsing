@@ -27,6 +27,9 @@
 Found a bug or Issue with the Bootstrapper?
 [Submit an issue](https://github.com/lostmagixainthere/Cloudstrap/issues/new/choose)
 
+
+𝙥𝙨𝙨𝙨𝙩𝙩𝙩 we have a discord server! 👉 [Join The Server](https://discord.gg/HM2xBBgfcZ)
+
 [repo-latest]:   https://github.com/lostmagixainthere/Cloudstrap/releases/latest
 
 [badge-repo-latest]: https://img.shields.io/github/v/release/lostmagixainthere/Cloudstrap?style=for-the-badge&color=4caf51
