@@ -24,6 +24,9 @@
 > Cloudstrap is not associated with Roblox Corporation,
 > Roblox is a trademark of Roblox Corporation.
 
+Found a bug or Issue with the Bootstrapper?
+╰┈➤ [Submit an issue](https://github.com/lostmagixainthere/Cloudstrap/issues/new/choose)
+
 [repo-latest]:   https://github.com/lostmagixainthere/Cloudstrap/releases/latest
 
 [badge-repo-latest]: https://img.shields.io/github/v/release/lostmagixainthere/Cloudstrap?style=for-the-badge&color=4caf51
