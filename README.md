@@ -6,7 +6,7 @@
 
 <div align="left">
 
-<img src="Images/cloudstrapbanner.png" width="200" />
+<img src="Images/cloudstrapbanner.png" width="1320" height="534" />
 
 
 
